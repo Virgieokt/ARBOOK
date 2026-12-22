@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="tubes26" size="1.000000 1.093045" />
+    <ImageTarget name="tubes25" size="1.000000 0.995733" />
+    <ImageTarget name="tubes23" size="1.000000 0.995733" />
+    <ImageTarget name="tubes22" size="1.000000 0.972273" />
+    <ImageTarget name="tubes21" size="1.000000 0.995733" />
+    <ImageTarget name="tubes20" size="1.000000 0.995733" />
+    <ImageTarget name="Irfanoiii" size="1.000000 1.428819" />
+    <ImageTarget name="FUDO" size="1.000000 2.228261" />
+    <ImageTarget name="Galing" size="1.000000 1.529274" />
+    <ImageTarget name="vufor" size="1.000000 2.053864" />
+    <ImageTarget name="ambil_tas" size="1.000000 0.990122" />
+  </Tracking>
+</QCARConfig>
